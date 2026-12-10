@@ -1,10 +1,10 @@
 {
-  "version": "2.0.40",
+  "version": "2.0.41",
   "description": "Lightweight Markdown viewer and editor (Community Edition).",
   "homepage": "https://www.mdview.cn/",
   "license": "Freeware",
-  "url": "https://www.mdview.cn/download/mdview-portable-2.0.40.zip",
-  "hash": "200233701cf6a376a0f5d0991536f71ea1095a61d138d7bbe3df9d63caf08cab",
+  "url": "https://www.mdview.cn/download/mdview-portable-2.0.41.zip",
+  "hash": "5077b7f6918c9725b171d2bfe4329463be685394c80a843cfe031c9ab5e5cbbc",
   "pre_install": [
     "$exe = Get-ChildItem -Path \"$dir\" -Filter 'mdview_*.exe' | Select-Object -First 1",
     "if ($exe) { Move-Item -LiteralPath $exe.FullName -Destination \"$dir\\mdview.exe\" -Force }"
