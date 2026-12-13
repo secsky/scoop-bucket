@@ -1,5 +1,5 @@
 {
-  "version": "26.1209.22210",
+  "version": "26.1209.41427",
   "description": "OpenAI Codex desktop app (via Wangnov/codex-app-mirror).",
   "homepage": "https://openai.com/codex/",
   "license": {
@@ -8,12 +8,12 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Wangnov/codex-app-mirror/releases/download/codex-app-26.1209.22210/OpenAI.Codex_26.1209.2770.0_x64__2p2nqsd0c76g0.Msix",
-      "hash": "603e38dad5e1e50c7e206045291f786048849a28ceafc03bef57382ff04f9ef2"
+      "url": "https://github.com/Wangnov/codex-app-mirror/releases/download/codex-app-26.1209.41427/OpenAI.Codex_26.1209.5187.0_x64__2p2nqsd0c76g0.Msix",
+      "hash": "71ed42793810effecee37660219e158c6ae9b8fbf1233ec30185015cc4d28d8f"
     },
     "arm64": {
-      "url": "https://github.com/Wangnov/codex-app-mirror/releases/download/codex-app-26.1209.22210/OpenAI.Codex_26.1209.2770.0_arm64__2p2nqsd0c76g0.Msix",
-      "hash": "54f1e7056da66144a7b63d639bc82e36cb7cfd00cfec6e42c833ad9ca097eede"
+      "url": "https://github.com/Wangnov/codex-app-mirror/releases/download/codex-app-26.1209.41427/OpenAI.Codex_26.1209.5187.0_arm64__2p2nqsd0c76g0.Msix",
+      "hash": "186b3598cf83bf9084f8baf0f707a62c9270816a2d695df072fbde7bbc342728"
     }
   },
   "pre_install": [
