@@ -1,5 +1,5 @@
 param(
-    [string]$ManifestPath = "bucket/codex.json",
+    [string]$ManifestPath = "bucket/codex-desktop.json",
     [string]$ReleaseManifestUrl = "https://github.com/Wangnov/codex-app-mirror/releases/latest/download/release-manifest.json"
 )
 

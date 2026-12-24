@@ -160,7 +160,6 @@
     "    Remove-Item -LiteralPath $protoKey -Recurse -Force -ErrorAction SilentlyContinue",
     "}"
   ],
-  "bin": "Codex.exe",
   "shortcuts": [
     [
       "Codex.exe",
